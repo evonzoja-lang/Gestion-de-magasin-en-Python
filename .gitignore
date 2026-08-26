@@ -1,0 +1,12 @@
+__pycache__/ 
+*.pyc 
+venv/ 
+build/ 
+dist/ 
+*.exe 
+*.msi 
+gestion_benefices.db 
+rapports/ 
+session.txt 
+_internal/ 
+*.spec 
