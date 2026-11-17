@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+*.exe
+dist_final/
+backups/
+rapports/
+session.txt
+essai.json
